@@ -25,7 +25,7 @@ A modern blog platform with authentication, blog CRUD, pagination, and responsiv
    - Create `.env`:
      ```env
      PORT=5000
-     MONGODB_URI=mongodb://localhost:27017/blogapp
+     MONGODB_URI=###############################
      JWT_SECRET=change-this-in-dev-please-32chars-min
      JWT_EXPIRE=7d
      ```
@@ -78,9 +78,7 @@ Client `.env`
   - Output: `dist`
   - Env: `VITE_API_URL=https://your-backend-domain/api`
 
-## Demo Credentials
-- Email: `demo@blogapp.dev`
-- Password: `Password123!`
+
 
 ## Notes
 - Ensure Mongo is running locally or use an Atlas URI.
